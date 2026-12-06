@@ -283,12 +283,12 @@ def render(path):
         "shot down); ballistic missiles hit Kyiv and Kaniv, damaging the "
         "Kaniv hydroelectric dam and closing its roadway, the town's only "
         "river crossing. EU: attacks on civilians could be war crimes.",
-        font(False, 12), tw, INK, 15, 5)
+        font(False, 12), tw, INK, 14, 5)
     text_block(
-        d, tx, yy + 3,
+        d, tx, yy + 2,
         "Doha Forum: MI6 chief cites 600,000+ Russian troops killed, "
         "1.6M+ casualties since 2022.",
-        font(False, 12), tw, GREY, 15, 3)
+        font(False, 12), tw, GREY, 14, 3)
 
     sx = m + lead_w + 8
     sw = W - m - sx
